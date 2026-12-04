@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.13.44 (2026-12-04)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [76175b2](https://github.com/zerocluster/proxy/commit/76175b2); 👬 zdm)
+
+Compare with the previous release: [v1.13.43...v1.13.44](https://github.com/zerocluster/proxy/compare/v1.13.43...v1.13.44)
+
 ### v1.13.43 (2026-12-03)
 
 **Other changes**:
