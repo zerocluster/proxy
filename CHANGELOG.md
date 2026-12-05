@@ -1,5 +1,21 @@
 # Changelog
 
+### v1.14.0 (2026-12-05)
+
+**New features**:
+
+- \[MINOR] feat: rename env.name to env.appName (● [8ef357f](https://github.com/zerocluster/proxy/commit/8ef357f); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename afterAppStarted lifecycle hook to afterStart (● [fb325fd](https://github.com/zerocluster/proxy/commit/fb325fd); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [6bba393](https://github.com/zerocluster/proxy/commit/6bba393), [5c10c01](https://github.com/zerocluster/proxy/commit/5c10c01); 👬 zdm)
+
+Compare with the previous release: [v1.13.44...v1.14.0](https://github.com/zerocluster/proxy/compare/v1.13.44...v1.14.0)
+
 ### v1.13.44 (2026-12-04)
 
 **Other changes**:
