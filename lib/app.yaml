@@ -10,4 +10,4 @@ defaultService: main
 
 components:
   env:
-    name: proxy
+    appName: proxy
