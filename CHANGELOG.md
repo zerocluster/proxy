@@ -1,5 +1,15 @@
 # Changelog
 
+### v1.14.1 (2026-12-10)
+
+**Other changes**:
+
+- build(deps): remove nginx optional dependency (● [a70ba38](https://github.com/zerocluster/proxy/commit/a70ba38); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [2ed291c](https://github.com/zerocluster/proxy/commit/2ed291c); 👬 zdm)
+
+Compare with the previous release: [v1.14.0...v1.14.1](https://github.com/zerocluster/proxy/compare/v1.14.0...v1.14.1)
+
 ### v1.14.0 (2026-12-05)
 
 **New features**:
