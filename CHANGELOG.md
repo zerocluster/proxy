@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.14.4 (2026-12-12)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename app services to environments (● [f5c45d6](https://github.com/zerocluster/proxy/commit/f5c45d6); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [bcd45f2](https://github.com/zerocluster/proxy/commit/bcd45f2); 👬 zdm)
+
+Compare with the previous release: [v1.14.3...v1.14.4](https://github.com/zerocluster/proxy/compare/v1.14.3...v1.14.4)
+
 ### v1.14.3 (2026-12-11)
 
 **Other changes**:
