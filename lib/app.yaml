@@ -3,8 +3,10 @@ dependencies:
 
 environments:
   default:
-    components:
+    requiredComponents:
       proxyServer: true
+
+    components: ~
 
 defaultEnvironmentName: default
 
