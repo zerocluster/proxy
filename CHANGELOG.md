@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.14.5 (2026-12-13)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: add app required components (● [30246d9](https://github.com/zerocluster/proxy/commit/30246d9); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [b6ca5f5](https://github.com/zerocluster/proxy/commit/b6ca5f5); 👬 zdm)
+
+Compare with the previous release: [v1.14.4...v1.14.5](https://github.com/zerocluster/proxy/compare/v1.14.4...v1.14.5)
+
 ### v1.14.4 (2026-12-12)
 
 **Code refactoring**:
