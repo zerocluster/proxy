@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.14.7 (2026-12-14)
+
+**Bug fixes**:
+
+- \[PATCH] fix: update proxy server listener configuration (● [bec5ea5](https://github.com/zerocluster/proxy/commit/bec5ea5); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [7218daf](https://github.com/zerocluster/proxy/commit/7218daf); 👬 zdm)
+
+Compare with the previous release: [v1.14.6...v1.14.7](https://github.com/zerocluster/proxy/compare/v1.14.6...v1.14.7)
+
 ### v1.14.6 (2026-12-13)
 
 **Other changes**:
