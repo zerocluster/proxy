@@ -1,5 +1,21 @@
 # Changelog
 
+### v1.15.0 (2026-12-14)
+
+**New features**:
+
+- \[MINOR] feat: add proxy server context to zone logs (● [3457c12](https://github.com/zerocluster/proxy/commit/3457c12); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename proxy server hostname setting to address (● [faba5ec](https://github.com/zerocluster/proxy/commit/faba5ec); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [ebc8045](https://github.com/zerocluster/proxy/commit/ebc8045); 👬 zdm)
+
+Compare with the previous release: [v1.14.7...v1.15.0](https://github.com/zerocluster/proxy/compare/v1.14.7...v1.15.0)
+
 ### v1.14.7 (2026-12-14)
 
 **Bug fixes**:
