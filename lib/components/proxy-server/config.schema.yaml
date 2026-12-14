@@ -5,7 +5,7 @@
 - $id: config
   type: object
   properties:
-    hostname: { type: string, format: ip-address }
+    address: { type: string, format: hostname }
     port: { type: integer, format: ip-port }
 
     trustedSubnets:
@@ -90,4 +90,4 @@
       required: [enabled, port, serverNames]
 
   additionalProperties: false
-  required: [nginx, hostname, port, trustedSubnets, defaultZone, zones, whitelist, users]
+  required: [nginx, address, port, trustedSubnets, defaultZone, zones, whitelist, users]
