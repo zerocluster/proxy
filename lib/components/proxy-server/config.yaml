@@ -17,7 +17,7 @@ config:
   allowPorts: ~
   denyPorts: ~
 
-  nginx:
+  proxy:
     enabled: true
     port: ~
     serverNames: ~

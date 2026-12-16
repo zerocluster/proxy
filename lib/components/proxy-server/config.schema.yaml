@@ -72,7 +72,7 @@
         required: [enabled, password, whitelist, defaultZone, zones]
         additionalProperties: false
 
-    nginx:
+    proxy:
       type: object
       properties:
         enabled: { type: boolean }
@@ -90,4 +90,4 @@
       required: [enabled, port, serverNames]
 
   additionalProperties: false
-  required: [nginx, address, port, trustedSubnets, defaultZone, zones, whitelist, users]
+  required: [proxy, address, port, trustedSubnets, defaultZone, zones, whitelist, users]
