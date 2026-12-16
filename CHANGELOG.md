@@ -1,5 +1,27 @@
 # Changelog
 
+### v1.16.0 (2026-12-16)
+
+**New features**:
+
+- \[MINOR] feat: register proxy service with cluster metadata (● [3c871cb](https://github.com/zerocluster/proxy/commit/3c871cb); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: use service discovery to register the proxy service (● [e2faad1](https://github.com/zerocluster/proxy/commit/e2faad1); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename nginx proxy configuration to proxy (● [c9e70eb](https://github.com/zerocluster/proxy/commit/c9e70eb); 👬 zdm)
+
+**Other changes**:
+
+- chore: remove proxy zone logging (● [2b8788a](https://github.com/zerocluster/proxy/commit/2b8788a); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [c0854c2](https://github.com/zerocluster/proxy/commit/c0854c2); 👬 zdm)
+
+Compare with the previous release: [v1.15.0...v1.16.0](https://github.com/zerocluster/proxy/compare/v1.15.0...v1.16.0)
+
 ### v1.15.0 (2026-12-14)
 
 **New features**:
