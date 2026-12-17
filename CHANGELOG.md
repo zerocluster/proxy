@@ -1,5 +1,25 @@
 # Changelog
 
+### v1.16.1 (2026-12-17)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix proxy config (● [3acb5f2](https://github.com/zerocluster/proxy/commit/3acb5f2), [a0240a6](https://github.com/zerocluster/proxy/commit/a0240a6); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: proxy upstreamPort removed (● [1ca0bed](https://github.com/zerocluster/proxy/commit/1ca0bed); 👬 zdm)
+
+**Other changes**:
+
+- build(deps): add cluster optional dependency (● [8c033e7](https://github.com/zerocluster/proxy/commit/8c033e7); 👬 zdm)
+
+- chore: update config layout (● [3cc8a88](https://github.com/zerocluster/proxy/commit/3cc8a88); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [29543cd](https://github.com/zerocluster/proxy/commit/29543cd); 👬 zdm)
+
+Compare with the previous release: [v1.16.0...v1.16.1](https://github.com/zerocluster/proxy/compare/v1.16.0...v1.16.1)
+
 ### v1.16.0 (2026-12-16)
 
 **New features**:
