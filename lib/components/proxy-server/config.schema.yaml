@@ -8,6 +8,23 @@
     address: { type: string, format: hostname }
     port: { type: integer, format: ip-port }
 
+    proxy:
+      type: object
+      properties:
+        enabled: { type: boolean }
+        port:
+          anyOf:
+            - type: "null"
+            - { type: integer, format: ip-port }
+        serverNames:
+          anyOf:
+            - type: "null"
+            - { type: string, format: nginx-server-name }
+            - { type: array, items: { type: string, format: nginx-server-name }, minItems: 1, uniqueItems: true }
+
+      additionalProperties: false
+      required: [enabled, port, serverNames]
+
     trustedSubnets:
       anyOf:
         - { type: boolean }
@@ -72,22 +89,5 @@
         required: [enabled, password, whitelist, defaultZone, zones]
         additionalProperties: false
 
-    proxy:
-      type: object
-      properties:
-        enabled: { type: boolean }
-        port:
-          anyOf:
-            - type: "null"
-            - { type: integer, format: ip-port }
-        serverNames:
-          anyOf:
-            - type: "null"
-            - { type: string, format: nginx-server-name }
-            - { type: array, items: { type: string, format: nginx-server-name }, minItems: 1, uniqueItems: true }
-
-      additionalProperties: false
-      required: [enabled, port, serverNames]
-
   additionalProperties: false
-  required: [proxy, address, port, trustedSubnets, defaultZone, zones, whitelist, users]
+  required: [address, port, proxy, trustedSubnets, defaultZone, zones, whitelist, users]

@@ -5,6 +5,10 @@ optionalDependencies: ~
 config:
   address: 0.0.0.0
   port: 8085
+  proxy:
+    enabled: true
+    port: ~
+    serverNames: ~
 
   # proxy protocol trusted subnets:
   # true - trust all
@@ -16,8 +20,3 @@ config:
 
   allowPorts: ~
   denyPorts: ~
-
-  proxy:
-    enabled: true
-    port: ~
-    serverNames: ~
