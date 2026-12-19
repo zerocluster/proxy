@@ -1,14 +1,14 @@
 dependencies:
   - "@corejslib/app"
 
-environments:
+configurations:
   default:
     requiredComponents:
       proxyServer: true
 
     components: ~
 
-defaultEnvironmentName: default
+defaultConfigurationName: default
 
 components:
   env:
