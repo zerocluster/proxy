@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.16.3 (2026-12-19)
+
+**Bug fixes**:
+
+- \[PATCH] fix: rename environments to configurations (● [f0651c3](https://github.com/zerocluster/proxy/commit/f0651c3); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [895502f](https://github.com/zerocluster/proxy/commit/895502f), [f2cb072](https://github.com/zerocluster/proxy/commit/f2cb072); 👬 zdm)
+
+Compare with the previous release: [v1.16.2...v1.16.3](https://github.com/zerocluster/proxy/compare/v1.16.2...v1.16.3)
+
 ### v1.16.2 (2026-12-18)
 
 **Other changes**:
