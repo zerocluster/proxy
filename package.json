@@ -1,6 +1,6 @@
 {
     "name": "@zerocluster/proxy",
-    "version": "1.16.4",
+    "version": "1.16.5",
     "private": true,
     "description": "Proxy service",
     "keywords": [
